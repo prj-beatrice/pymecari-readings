@@ -3,11 +3,13 @@
 [Mecari](https://github.com/google/mecari) で日本語の読み仮名を推定する非公式の Python バインディングです。
 文全体の読み仮名の推定に機能を絞っており、Mecari 本体で利用できるアクセント推定や単語ごとの表記・読みの取得には対応していません。
 
-[読み仮名モデル](https://github.com/google/mecari/releases/tag/models-20261212) を wheel に同梱しているため、インストール後はオフラインで使えます。
-
 ## インストール
 
-TBW
+Linux x86-64 (glibc 2.38 以上) と CPython 3.12 以降に対応した wheel を [GitHub Releases](https://github.com/prj-beatrice/pymecari-readings/releases) で配布しています。
+
+```sh
+pip install https://github.com/prj-beatrice/pymecari-readings/releases/download/v0.1.0/pymecari_readings-0.1.0-cp312-abi3-manylinux_2_38_x86_64.whl
+```
 
 ## 使い方
 

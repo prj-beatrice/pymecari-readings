@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pymecari-readings"
+version = "0.1.0"
+description = "Japanese reading prediction with Mecari's readings model"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LLVM-LICENSE.txt", "NOTICE"]
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: C++",
+]
+
+[tool.setuptools]
+packages = ["pymecari_readings"]
+package-dir = {"" = "src"}

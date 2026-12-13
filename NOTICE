@@ -1,0 +1,9 @@
+pymecari-readings is an independent Python binding for Mecari.
+
+Mecari and the mecari_readings model (models-20261212)
+Copyright 2026 Google LLC
+https://github.com/google/mecari/releases/tag/models-20261212
+Licensed under the Apache License, Version 2.0.
+
+The binary extension also includes third-party libraries. Their license
+texts are included in pymecari_readings/licenses and LLVM-LICENSE.txt.

@@ -8,7 +8,7 @@
 Linux x86-64 (glibc 2.38 以上) と CPython 3.12 以降に対応した wheel を [GitHub Releases](https://github.com/prj-beatrice/pymecari-readings/releases) で配布しています。
 
 ```sh
-pip install https://github.com/prj-beatrice/pymecari-readings/releases/download/v0.1.0/pymecari_readings-0.1.0-cp312-abi3-manylinux_2_38_x86_64.whl
+pip install https://github.com/prj-beatrice/pymecari-readings/releases/download/v0.1.1/pymecari_readings-0.1.1-cp312-abi3-manylinux_2_38_x86_64.whl
 ```
 
 ## 使い方
